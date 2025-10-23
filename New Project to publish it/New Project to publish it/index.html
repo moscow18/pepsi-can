@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pepsi Can - Refreshing Beverage</title>
+    <link rel="stylesheet" href="can.css">
+    <link rel="icon" type="image/png" href="Pepsi-Logo-2023.png">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bottle.html">Bottle</a></li>
+                <li><a href="can.html" class="active">Can</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container fade-in">
+        <main class="main-content">
+            <h1>Pepsi Can</h1>
+            <img src="This half-frozen Pepsi can, caught between molten….jpg" alt="Pepsi Can"
+                class="product-image responsive-image">
+            <p>The Pepsi can is a popular beverage container known for its sleek design and refreshing taste. It is made
+                of aluminum, making it lightweight and easy to carry. The can features the iconic Pepsi logo and vibrant
+                colors that make it instantly recognizable.</p>
+            <h2>Features:</h2>
+            <ul>
+                <li>Material: Aluminum</li>
+                <li>Volume: 12 fl oz (355 ml)</li>
+                <li>Design: Sleek and modern with Pepsi branding</li>
+                <li>Recyclable: Environmentally friendly packaging</li>
+            </ul>
+            <h2>Available Flavors:</h2>
+            <div class="table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Flavor</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Original</td>
+                            <td>The classic Pepsi taste you love.</td>
+                        </tr>
+                        <tr>
+                            <td>Diet</td>
+                            <td>Zero calories, same great taste.</td>
+                        </tr>
+                        <tr>
+                            <td>Zero Sugar</td>
+                            <td>Zero sugar, maximum refreshment.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <h2>Testimonials:</h2>
+            <div class="sidebar">
+                <blockquote class="highlight">
+                    <p>"Pepsi Can is my go-to drink for every occasion!" - John D.</p>
+                </blockquote>
+                <blockquote class="highlight">
+                    <p>"The perfect balance of taste and convenience." - Sarah K.</p>
+                </blockquote>
+            </div>
+            <h2>Enjoy Your Pepsi!</h2>
+            <p>Whether you're at a party, watching a game, or just relaxing, a cold Pepsi can is the perfect companion.
+                Grab one today and experience the classic taste of Pepsi!</p>
+            <a href="#" class="button" id="buy-button">Buy Now</a>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 PepsiCo, Inc. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal for Buy Now -->
+    <div id="buy-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Buy Pepsi Can</h2>
+            <form>
+                <div class="form-group">
+                    <label for="quantity">Quantity:</label>
+                    <input type="number" id="quantity" name="quantity" min="1" value="1">
+                </div>
+                <div class="form-group">
+                    <label for="flavor">Flavor:</label>
+                    <select id="flavor" name="flavor">
+                        <option value="original">Original</option>
+                        <option value="diet">Diet</option>
+                        <option value="zero">Zero Sugar</option>
+                    </select>
+                </div>
+                <button type="submit" class="button">Add to Cart</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="can.js"></script>
+</body>
+
+</html>
